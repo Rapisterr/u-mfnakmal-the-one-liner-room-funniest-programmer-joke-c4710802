@@ -1,0 +1,1 @@
+Entrants send a single line of comedy about programming: a bug, a deploy, a code review, a standup that ran long. Entries are capped at 140 characters, so the joke has to land fast.
